@@ -1,0 +1,50 @@
+{
+	"folders": [
+		{
+			"name": "PrestaShop Migration",
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"**/.git": true,
+			"**/.DS_Store": true,
+			"**/*.log": true
+		},
+		"search.exclude": {
+			"**/.git": true
+		},
+		"files.watcherExclude": {
+			"**/.git/objects/**": true,
+			"**/.git/subtree-cache/**": true
+		},
+		"editor.defaultFormatter": "esbenp.prettier-vscode",
+		"editor.formatOnSave": true,
+		"[markdown]": {
+			"editor.defaultFormatter": "esbenp.prettier-vscode",
+			"editor.wordWrap": "on",
+			"editor.quickSuggestions": {
+				"comments": "off",
+				"strings": "off",
+				"other": "off"
+			}
+		},
+		"[shellscript]": {
+			"editor.defaultFormatter": "timonwong.shellcheck",
+			"editor.tabSize": 2
+		},
+		"files.associations": {
+			"*.sh": "shellscript",
+			"*.md": "markdown"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"esbenp.prettier-vscode",
+			"timonwong.shellcheck",
+			"yzhang.markdown-all-in-one",
+			"davidanson.vscode-markdownlint"
+		]
+	}
+}
+
